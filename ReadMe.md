@@ -1,90 +1,92 @@
-<h1 align="center">Hi, I'm Soufiane 👋</h1>
+<!-- ===================== HEADER ===================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Soufiane%20Abdelouahab&fontSize=50&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Software%20%26%20QA%20Engineer%20%C2%B7%20Project%20Hephaestus&descSize=18&descAlignY=58" width="100%" alt="header"/>
 
 <p align="center">
-  <b>Software &amp; QA Engineer</b> — I build software, and the systems that prove it works.<br/>
-  Enterprise integrations by day · LLMs from first principles and the tools to test them by night.
+  <a href="https://github.com/githubsouf">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C03&center=true&vCenter=true&width=620&lines=Software+Engineer+%40+GMI;QA+engineer%3A+I+test+the+tests;Building+LLMs+from+scratch;Creator+of+FORGE+and+Cupellum;Coding+since+I+was+14" alt="typing"/>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/soufiane-abdelouahab"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"/></a>
-  <a href="mailto:soufianrabdelouahab@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://discord.gg/soufi4ne"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"/></a>
+  <a href="https://linkedin.com/in/soufiane-abdelouahab"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://discord.gg/soufi4ne"><img src="https://skillicons.dev/icons?i=discord" height="40" alt="Discord"/></a>&nbsp;
+  <a href="mailto:soufianrabdelouahab@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email"/></a>
 </p>
 
----
+<!-- ===================== ABOUT ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="34" alt="👋"/> About Me
 
-### 🧭 About me
+- 🔭 I’m currently working as a **Software Engineer @ GMI – Global Market Innovators**
+- 🎯 Focus: **ASP.NET, React, Salesforce & Shopify integrations**, enterprise systems.
+- 🧪 **QA engineer at heart** — I don’t trust a number until I’ve tested the test.
+- 🔥 Building **LLMs from first principles**, and the tools that build and test them — *Project Hephaestus*.
+- 🤝 I’m looking to collaborate on **full-stack projects** (React, ASP.NET, Node.js), **system integrations** and **AI tooling**.
+- 🌱 I’m currently learning **AI integration, DevOps pipelines, cloud architectures (Azure, AWS)** and advanced backend optimizations.
+- 💬 Ask me about **ASP.NET, React, Salesforce integrations, e-commerce (Shopify/Intershop), system automation** and **LLM evaluation**.
+- ⚡ Fun fact: I’ve been coding since I was 14 — what started as curiosity became a career delivering real-world solutions.
 
-- 🏢 **Software Engineer @ GMI – Global Market Innovators** — enterprise systems and integrations in ASP.NET, React and SQL Server: Salesforce, Shopify/Intershop, payment processors, cloud telephony.
-- 🧪 **QA engineer at heart** — I don't trust a number until I've tested the test. Regression gates, deterministic checks, reproducible benchmarks, CI that fails loudly.
-- 🧠 **Building language models from scratch** — and the infrastructure to evaluate and automate them.
-- 🛤️ Experience with **model-based design and verification** of safety-critical software (ANSYS SCADE).
-- ⚡ Coding since I was 14.
+<!-- ===================== HEPHAESTUS ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="34" alt="🔥"/> Project Hephaestus — *build the tools that build everything else*
 
----
+<p align="center">
+  <a href="https://github.com/githubsouf/forge"><img src="https://github-stats-extended.vercel.app/api/pin?username=githubsouf&repo=forge&theme=tokyonight&hide_border=true" alt="FORGE"/></a>
+  <a href="https://github.com/githubsouf/cupellum"><img src="https://github-stats-extended.vercel.app/api/pin?username=githubsouf&repo=cupellum&theme=tokyonight&hide_border=true" alt="Cupellum"/></a>
+  <a href="https://github.com/githubsouf/SouL-Flame-CLM"><img src="https://github-stats-extended.vercel.app/api/pin?username=githubsouf&repo=SouL-Flame-CLM&theme=tokyonight&hide_border=true" alt="SouL Flame"/></a>
+</p>
 
-### 🔥 Project Hephaestus — *build the tools that build everything else*
+```mermaid
+flowchart LR
+    F["🔨 FORGE<br/><i>builds it</i>"] --> S["🔥 SouL Flame<br/><i>burns it</i>"] --> C["⚗️ Cupellum<br/><i>assays it</i>"]
+    C -. regression gate .-> F
+```
 
-| Project | What it is | Stack |
+| | Project | What it does |
 |---|---|---|
-| 🔨 **[FORGE](https://github.com/githubsouf/forge)** | Autonomous software-engineering pipeline: Scout → Architect → Developer → tests → **independent** reviewer → human approval. Event-sourced, budget-capped, every decision replayable. | Python · Claude / Mistral · SQLite · git worktrees |
-| ⚗️ **[Cupellum](https://github.com/githubsouf/cupellum)** | *Fire-assay for language models.* Versioned benchmarks, deterministic checks, opt-in LLM judge, run history and a CI regression gate that blocks quality drops. | Python · pandas · Streamlit · GitHub Actions |
-| 🔥 **[SouL Flame](https://github.com/githubsouf/SouL-Flame-CLM)** | A decoder-only Transformer built **from first principles** — attention, LayerNorm, GELU, embeddings, LM head — each layer implemented and tested before the next. | Python · PyTorch |
+| 🔨 | **[FORGE](https://github.com/githubsouf/forge)** | Autonomous software-engineering pipeline: Scout → Architect → Developer → tests → **independent** reviewer → human approval. Event-sourced, budget-capped, every decision replayable. |
+| ⚗️ | **[Cupellum](https://github.com/githubsouf/cupellum)** | *Fire-assay for language models* — versioned benchmarks, deterministic checks, opt-in LLM judge, and a CI gate that blocks quality drops. |
+| 🔥 | **[SouL Flame](https://github.com/githubsouf/SouL-Flame-CLM)** | A decoder-only Transformer built **from first principles** in PyTorch — every layer implemented and tested before the next. |
 
-> FORGE builds it · SouL Flame burns it · Cupellum assays it.
+<!-- ===================== MORE PROJECTS ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="34" alt="🚀"/> More things I’ve built
 
----
+| | Project | What it is |
+|---|---|---|
+| 🛡️ | **[Test-menaces-Apis](https://github.com/githubsouf/Test-menaces-Apis)** | API threat-assessment tool: guided OWASP questionnaires (BOLA, broken authentication), rule engine, PDF reports — *FastAPI · SQLite* |
+| 🌞 | **[OneShot](https://github.com/githubsouf/OneShot)** | IoT sunscreen dispenser: Arduino load-cell metering, live usage tracking, pay-per-ml with automatic refunds — *Python · Arduino* |
+| 🦠 | **[SIR-SIS-Model](https://github.com/githubsouf/SIR-SIS-Model)** | Modelling the spread of the Conficker worm with SIR/SIS epidemic models solved by Runge-Kutta 4 — *R* |
+| 👨‍👩‍👧 | **[Genius-Lab](https://github.com/githubsouf/Genius-Lab)** | Registration, scheduling and payments platform for children’s activities |
 
-### 🛠️ More things I've built
+<!-- ===================== TECH STACK ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="34" alt="💻"/> Tech Stack
 
-| Project | What it is |
-|---|---|
-| 🛡️ **[Test-menaces-Apis](https://github.com/githubsouf/Test-menaces-Apis)** | API threat-assessment tool: guided OWASP questionnaires (BOLA, broken authentication), rule engine, PDF reports. *FastAPI · SQLite* |
-| 🌞 **[OneShot](https://github.com/githubsouf/OneShot)** | IoT sunscreen dispenser: Arduino load-cell metering, live usage tracking, pay-per-ml with automatic refunds, mobile-first UI. *Python · Arduino* |
-| 🦠 **[SIR-SIS-Model](https://github.com/githubsouf/SIR-SIS-Model)** | Modelling the spread of the Conficker worm with SIR/SIS epidemic models solved by Runge-Kutta 4. *R* |
-| 👨‍👩‍👧 **[Genius-Lab](https://github.com/githubsouf/Genius-Lab)** | Registration, scheduling and payments platform for children's activities. |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cs,cpp,c,java,ts,js,php,graphql,dotnet,react,nextjs,angular,vue,nodejs,fastapi,spring,laravel,tailwind,bootstrap,html,pytorch,mysql,postgres,mongodb,sqlite,docker,kubernetes,aws,cloudflare,firebase,vercel,nginx,jenkins,githubactions,git,github,postman,figma,maven,powershell,wordpress&perline=14" alt="tech stack"/>
+</p>
 
----
+<!-- ===================== STATS ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="34" alt="⚡"/> GitHub Stats
 
-### 🧰 Toolbox
+<p align="center">
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=githubsouf&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" alt="GitHub stats"/>
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs?username=githubsouf&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+</p>
 
-**Languages** &nbsp;
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=githubsouf&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
 
-**Backend & web** &nbsp;
-![.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+<!-- ===================== SNAKE ===================== -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/githubsouf/githubsouf/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/githubsouf/githubsouf/output/github-snake.svg"/>
+    <img alt="snake eating my contribution graph" src="https://raw.githubusercontent.com/githubsouf/githubsouf/output/github-snake.svg"/>
+  </picture>
+</p>
 
-**AI / ML** &nbsp;
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Mistral](https://img.shields.io/badge/Mistral_API-FA520F?style=flat-square&logo=mistralai&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+<!-- ===================== FOOTER ===================== -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=githubsouf&style=for-the-badge&color=0e75b6&label=Profile+views" alt="profile views"/>
+</p>
 
-**Testing, DevOps & data** &nbsp;
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-
----
-
-### 🌱 Right now
-
-- Teaching FORGE to repair its own failing tests before a human ever sees the change
-- Growing Cupellum's benchmark with questions strong models actually get wrong
-- Training SouL Flame end to end
-
-<p align="center"><i>Engineering output over activity.</i></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
