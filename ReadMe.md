@@ -65,14 +65,15 @@ class Soufiane:
 
 | Date | Project | Change |
 |---|---|---|
+| 2026-12-01 | [FORGE](https://github.com/githubsouf/forge) | [patrol: use the default FORGE home (runner context is not allowed in...](https://github.com/githubsouf/forge/commit/bc4051914068f5a42668da38a42a6c16c76e2efb) |
 | 2026-12-01 | [SouL Flame](https://github.com/githubsouf/SouL-Flame-CLM) | [CI: run the component tests on every push, weekly, and on PRs](https://github.com/githubsouf/SouL-Flame-CLM/commit/4a69e4e1d22ddd6e9d1fbe52cb047877f97990e0) |
 | 2026-12-01 | [Cupellum](https://github.com/githubsouf/cupellum) | [Automation: tag-driven releases and Dependabot](https://github.com/githubsouf/cupellum/commit/0e5d87dc9b45a05dd8eac237c32e2386671a6f50) |
 | 2026-12-01 | [FORGE](https://github.com/githubsouf/forge) | [Automation: weekly self-patrol, tag-driven releases, Dependabot](https://github.com/githubsouf/forge/commit/1bdaa70ec67bb94b18f84488188c680892b8b3f6) |
 | 2026-11-30 | [FORGE](https://github.com/githubsouf/forge) | [Budget: price every Mistral model family as Mistral](https://github.com/githubsouf/forge/commit/297ac635cee67fb3b524ab438e23314f904d6434) |
 | 2026-11-30 | [FORGE](https://github.com/githubsouf/forge) | [Refuse human-only tasks; document Mistral; link Cupellum](https://github.com/githubsouf/forge/commit/a6304e2ea878dd0581f494b206db0d12360356e2) |
-| 2026-11-30 | [Cupellum](https://github.com/githubsouf/cupellum) | [CI: skip the live evaluation when no API key secret is set](https://github.com/githubsouf/cupellum/commit/c248b524532f659558da2d464957cc5669a661c5) |
 
 <p align="center"><sub>
+  <a href="https://github.com/githubsouf/forge/releases/tag/v0.1.0">FORGE v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/cupellum/releases/tag/v0.1.0">Cupellum v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/forge/issues/1">FORGE patrol: 1 open finding across 3 repos</a><br/>
   refreshed every day by a GitHub Action in this repo
 </sub></p>
 
