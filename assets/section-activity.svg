@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="img" aria-label="GITHUB ACTIVITY">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f17"/>
+      <stop offset="0.6" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1b1220"/>
+    </linearGradient>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6a00" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#ff6a00"/>
+      <stop offset="0.5" stop-color="#ffb347"/>
+      <stop offset="0.7" stop-color="#ff3d00"/>
+      <stop offset="1" stop-color="#ff3d00" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffd9b8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="1" r="0.6">
+      <stop offset="0" stop-color="#ff6a00" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#ff3d00" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ff3d00" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="90" fill="url(#bg)"/>
+  <rect width="1200" height="90" fill="url(#grid)"/>
+  <ellipse cx="600.0" cy="90" rx="660.0" ry="67.5" fill="url(#glow)">
+    <animate attributeName="opacity" values="0.65;1;0.75;1;0.65" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+  <circle cx="1107" cy="95" r="2.5" fill="#ff8c1a" opacity="0">
+    <animate attributeName="cy" values="95;39" dur="5.5s" begin="5.3s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="1107;1078" dur="5.5s" begin="5.3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.7;1" dur="5.5s" begin="5.3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="598" cy="95" r="1.7" fill="#ffd27a" opacity="0">
+    <animate attributeName="cy" values="95;38" dur="4.1s" begin="5.7s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="598;628" dur="4.1s" begin="5.7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.7;1" dur="4.1s" begin="5.7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="378" cy="95" r="1.6" fill="#ff6a00" opacity="0">
+    <animate attributeName="cy" values="95;5" dur="4.8s" begin="5.0s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="378;349" dur="4.8s" begin="5.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.7;1" dur="4.8s" begin="5.0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="95" r="2.7" fill="#ff6a00" opacity="0">
+    <animate attributeName="cy" values="95;19" dur="6.4s" begin="5.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="980;949" dur="6.4s" begin="5.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.7;1" dur="6.4s" begin="5.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="113" cy="95" r="2.6" fill="#ffb347" opacity="0">
+    <animate attributeName="cy" values="95;42" dur="3.8s" begin="5.6s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="113;104" dur="3.8s" begin="5.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.7;1" dur="3.8s" begin="5.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="354" cy="95" r="2.2" fill="#ffd27a" opacity="0">
+    <animate attributeName="cy" values="95;53" dur="6.0s" begin="0.9s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="354;318" dur="6.0s" begin="0.9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.7;1" dur="6.0s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="612" cy="95" r="1.7" fill="#ffd27a" opacity="0">
+    <animate attributeName="cy" values="95;45" dur="7.3s" begin="5.3s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="612;587" dur="7.3s" begin="5.3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.7;1" dur="7.3s" begin="5.3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1063" cy="95" r="2.0" fill="#ffd27a" opacity="0">
+    <animate attributeName="cy" values="95;41" dur="6.4s" begin="0.3s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="1063;1098" dur="6.4s" begin="0.3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.7;1" dur="6.4s" begin="0.3s" repeatCount="indefinite"/>
+  </circle>
+  <text x="40" y="50" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="4" fill="url(#title)">GITHUB ACTIVITY</text>
+  <text x="40" y="75" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#8b949e">commits, streaks and a hungry snake</text>
+  <rect x="40" y="86" width="1120" height="2" fill="url(#ember)" opacity="0.9">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+  </rect>
+</svg>
