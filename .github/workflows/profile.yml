@@ -1,0 +1,44 @@
+name: Refresh profile
+
+# Daily: pull the latest Project Hephaestus commits, releases and the FORGE
+# patrol status into the README, and rebuild the animated banners. Commits only
+# when something actually changed, so quiet days leave no noise in the history.
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: rebuild banners
+        run: python scripts/make_banners.py assets
+      - name: refresh the forge log
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/update_activity.py ReadMe.md
+      - name: commit if changed
+        run: |
+          if git diff --quiet; then echo "nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A ReadMe.md assets
+          git commit -m "Refresh profile activity"
+          git push

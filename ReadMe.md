@@ -59,6 +59,25 @@ class Soufiane:
   </tr>
 </table>
 
+<img src="assets/section-forge-log.svg" width="100%" alt="From the forge"/>
+
+<!-- HEPHAESTUS-LOG:START -->
+
+| Date | Project | Change |
+|---|---|---|
+| 2026-11-30 | [FORGE](https://github.com/githubsouf/forge) | [Budget: price every Mistral model family as Mistral](https://github.com/githubsouf/forge/commit/297ac635cee67fb3b524ab438e23314f904d6434) |
+| 2026-11-30 | [FORGE](https://github.com/githubsouf/forge) | [Refuse human-only tasks; document Mistral; link Cupellum](https://github.com/githubsouf/forge/commit/a6304e2ea878dd0581f494b206db0d12360356e2) |
+| 2026-11-30 | [Cupellum](https://github.com/githubsouf/cupellum) | [CI: skip the live evaluation when no API key secret is set](https://github.com/githubsouf/cupellum/commit/c248b524532f659558da2d464957cc5669a661c5) |
+| 2026-11-28 | [Cupellum](https://github.com/githubsouf/cupellum) | [Cupellum 0.1.0: fire-assay for language models](https://github.com/githubsouf/cupellum/commit/419eae6dd1e7367bed5c4bdbf0885741115d2082) |
+| 2026-11-28 | [FORGE](https://github.com/githubsouf/forge) | [Add Mistral as an LLM provider](https://github.com/githubsouf/forge/commit/c79c03c1384b585101cbe9d5b7af51016b779f5b) |
+| 2026-11-28 | [FORGE](https://github.com/githubsouf/forge) | [Scout: only flag TODO markers that live in comments](https://github.com/githubsouf/forge/commit/16a010fa9114922bf7e5e8e7c6086d3a0c4d9a51) |
+
+<p align="center"><sub>
+  refreshed every day by a GitHub Action in this repo
+</sub></p>
+
+<!-- HEPHAESTUS-LOG:END -->
+
 <img src="assets/section-stack.svg" width="100%" alt="Tech stack"/>
 
 <p align="center">
