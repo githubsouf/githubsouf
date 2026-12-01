@@ -190,6 +190,7 @@ def section(slug, title, sub):
 
 section("about", "ABOUT", "class Soufiane  # software engineer & QA")
 section("hephaestus", "PROJECT HEPHAESTUS", "build the tools that build everything else")
+section("forge-log", "FROM THE FORGE", "latest commits across Project Hephaestus, refreshed daily")
 section("stack", "TECH STACK", "what I build and test with")
 section("activity", "GITHUB ACTIVITY", "commits, streaks and a hungry snake")
-print("wrote 4 section titles")
+print("wrote 5 section titles")
