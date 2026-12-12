@@ -65,12 +65,12 @@ class Soufiane:
 
 | Date | Project | Change |
 |---|---|---|
-| 2026-12-01 | [FORGE](https://github.com/githubsouf/forge) | [patrol: use the default FORGE home (runner context is not allowed in...](https://github.com/githubsouf/forge/commit/bc4051914068f5a42668da38a42a6c16c76e2efb) |
-| 2026-12-01 | [SouL Flame](https://github.com/githubsouf/SouL-Flame-CLM) | [CI: run the component tests on every push, weekly, and on PRs](https://github.com/githubsouf/SouL-Flame-CLM/commit/4a69e4e1d22ddd6e9d1fbe52cb047877f97990e0) |
-| 2026-12-01 | [Cupellum](https://github.com/githubsouf/cupellum) | [Automation: tag-driven releases and Dependabot](https://github.com/githubsouf/cupellum/commit/0e5d87dc9b45a05dd8eac237c32e2386671a6f50) |
-| 2026-12-01 | [FORGE](https://github.com/githubsouf/forge) | [Automation: weekly self-patrol, tag-driven releases, Dependabot](https://github.com/githubsouf/forge/commit/1bdaa70ec67bb94b18f84488188c680892b8b3f6) |
-| 2026-11-30 | [FORGE](https://github.com/githubsouf/forge) | [Budget: price every Mistral model family as Mistral](https://github.com/githubsouf/forge/commit/297ac635cee67fb3b524ab438e23314f904d6434) |
-| 2026-11-30 | [FORGE](https://github.com/githubsouf/forge) | [Refuse human-only tasks; document Mistral; link Cupellum](https://github.com/githubsouf/forge/commit/a6304e2ea878dd0581f494b206db0d12360356e2) |
+| 2026-12-12 | [Cupellum](https://github.com/githubsouf/cupellum) | [Add Jev (TypeSafe) as a judge via OpenRouter System One](https://github.com/githubsouf/cupellum/commit/547363596fec55eea7285f2b8fb3c979b723db44) |
+| 2026-12-01 | [FORGE](https://github.com/githubsouf/forge) | [patrol: use the default FORGE home (runner context is not allowed in...](https://github.com/githubsouf/forge/commit/425c0dcb79278e706de7704fe431dacbbe0492ae) |
+| 2026-12-01 | [SouL Flame](https://github.com/githubsouf/SouL-Flame-CLM) | [CI: run the component tests on every push, weekly, and on PRs](https://github.com/githubsouf/SouL-Flame-CLM/commit/099e0b4089f1e1b3fd901be4b86d668a2806eb22) |
+| 2026-12-01 | [Cupellum](https://github.com/githubsouf/cupellum) | [Automation: tag-driven releases and Dependabot](https://github.com/githubsouf/cupellum/commit/6ae7707e65e3bd0dc32a27dc0d86f4a950d14e96) |
+| 2026-12-01 | [FORGE](https://github.com/githubsouf/forge) | [Automation: weekly self-patrol, tag-driven releases, Dependabot](https://github.com/githubsouf/forge/commit/1e4946d1927256b4d5b5c9faa58f6f6fe9040245) |
+| 2026-11-30 | [FORGE](https://github.com/githubsouf/forge) | [Budget: price every Mistral model family as Mistral](https://github.com/githubsouf/forge/commit/29e6cfacca43ce34952ddce08d2f3a4df40dca66) |
 
 <p align="center"><sub>
   <a href="https://github.com/githubsouf/forge/releases/tag/v0.1.0">FORGE v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/cupellum/releases/tag/v0.1.0">Cupellum v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/forge/issues/1">FORGE patrol: 1 open finding across 3 repos</a><br/>
