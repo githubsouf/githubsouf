@@ -71,12 +71,12 @@ class Soufiane:
 
 | Date | Project | Change |
 |---|---|---|
-| 2026-12-12 | [Cupellum](https://github.com/githubsouf/cupellum) | [Add Jev (TypeSafe) as a judge via OpenRouter System One](https://github.com/githubsouf/cupellum/commit/547363596fec55eea7285f2b8fb3c979b723db44) |
-| 2026-12-01 | [FORGE](https://github.com/githubsouf/forge) | [patrol: use the default FORGE home (runner context is not allowed in...](https://github.com/githubsouf/forge/commit/425c0dcb79278e706de7704fe431dacbbe0492ae) |
-| 2026-12-01 | [SouL Flame](https://github.com/githubsouf/SouL-Flame-CLM) | [CI: run the component tests on every push, weekly, and on PRs](https://github.com/githubsouf/SouL-Flame-CLM/commit/099e0b4089f1e1b3fd901be4b86d668a2806eb22) |
-| 2026-12-01 | [Cupellum](https://github.com/githubsouf/cupellum) | [Automation: tag-driven releases and Dependabot](https://github.com/githubsouf/cupellum/commit/6ae7707e65e3bd0dc32a27dc0d86f4a950d14e96) |
-| 2026-12-01 | [FORGE](https://github.com/githubsouf/forge) | [Automation: weekly self-patrol, tag-driven releases, Dependabot](https://github.com/githubsouf/forge/commit/1e4946d1927256b4d5b5c9faa58f6f6fe9040245) |
-| 2026-11-30 | [FORGE](https://github.com/githubsouf/forge) | [Budget: price every Mistral model family as Mistral](https://github.com/githubsouf/forge/commit/29e6cfacca43ce34952ddce08d2f3a4df40dca66) |
+| 2026-12-12 | [SouL Flame](https://github.com/githubsouf/SouL-Flame-CLM) | [README: link the sibling Hephaestus projects](https://github.com/githubsouf/SouL-Flame-CLM/commit/1dc9ea62fed0985a5af72ff2d1063f33169ccacc) |
+| 2026-12-12 | [FORGE](https://github.com/githubsouf/forge) | [README: link the sibling Hephaestus projects](https://github.com/githubsouf/forge/commit/988517089d18e0af55e2afac305d6ace74e49395) |
+| 2026-12-12 | [Cupellum](https://github.com/githubsouf/cupellum) | [README: link the sibling Hephaestus projects](https://github.com/githubsouf/cupellum/commit/453a86b50a9196426861868e33332d229a785fc5) |
+| 2026-12-12 | [pyrite](https://github.com/githubsouf/pyrite) | [Plugin and docs: explorer and coverage-hunter agents, pyrite as a mul...](https://github.com/githubsouf/pyrite/commit/22d0660a9f7398701ebb9b288b364fe814ea75e9) |
+| 2026-12-12 | [pyrite](https://github.com/githubsouf/pyrite) | [Agent team and pyrite auto: explore, author, mutate, cover](https://github.com/githubsouf/pyrite/commit/cd84eb64770d8a1c4312536114b904426c182b3a) |
+| 2026-12-12 | [pyrite](https://github.com/githubsouf/pyrite) | [White box: V8 coverage of the E2E run, browser and Node backend](https://github.com/githubsouf/pyrite/commit/8aa6cbea6653d6324f1d247156b98a637c9a2633) |
 
 <p align="center"><sub>
   <a href="https://github.com/githubsouf/forge/releases/tag/v0.1.0">FORGE v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/cupellum/releases/tag/v0.1.0">Cupellum v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/forge/issues/1">FORGE patrol: 1 open finding across 3 repos</a><br/>
