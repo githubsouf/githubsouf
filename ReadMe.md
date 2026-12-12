@@ -27,6 +27,7 @@ class Soufiane:
         "FORGE":      "autonomous engineering pipeline, human approval gate",
         "Cupellum":   "fire-assay for language models",
         "SouL Flame": "a Transformer written from scratch in PyTorch",
+        "pyrite":     "agents that reverse-engineer your app, then test it black and white box",
     }
 
     coding_since = 14  # curiosity first, then a career
@@ -40,21 +41,26 @@ class Soufiane:
 </p>
 <p align="center">
   <a href="https://github.com/githubsouf/SouL-Flame-CLM"><img src="https://github-stats-extended.vercel.app/api/pin?username=githubsouf&repo=SouL-Flame-CLM&theme=tokyonight&hide_border=true&description_lines_count=3" alt="SouL Flame"/></a>
+  <a href="https://github.com/githubsouf/pyrite"><img src="https://github-stats-extended.vercel.app/api/pin?username=githubsouf&repo=pyrite&theme=tokyonight&hide_border=true&description_lines_count=3" alt="pyrite"/></a>
 </p>
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <b><a href="https://github.com/githubsouf/forge">FORGE</a></b><br/>
       <sub>Scout, Architect, Developer, tests, an <b>independent</b> reviewer, then a human gate. Event-sourced, budget-capped, every decision replayable. Loop engineering, with the human kept in charge.</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <b><a href="https://github.com/githubsouf/cupellum">Cupellum</a></b><br/>
       <sub>Versioned benchmarks, deterministic checks, an opt-in LLM judge and a CI gate that fails the build when model quality drops. A judge is the last resort.</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <b><a href="https://github.com/githubsouf/SouL-Flame-CLM">SouL Flame</a></b><br/>
       <sub>Attention, LayerNorm, GELU, embeddings and the LM head, each one implemented and tested before the next. No ready-made Transformer.</sub>
+    </td>
+    <td width="25%" valign="top">
+      <b><a href="https://github.com/githubsouf/pyrite">pyrite</a></b><br/>
+      <sub>An explorer agent maps your app, others write the Playwright suite, mutation testing checks the tests catch real bugs, and V8 coverage shows what code they never touched.</sub>
     </td>
   </tr>
 </table>

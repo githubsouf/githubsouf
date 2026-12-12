@@ -18,7 +18,7 @@ import urllib.request
 from pathlib import Path
 
 OWNER = "githubsouf"
-REPOS = {"forge": "FORGE", "cupellum": "Cupellum", "SouL-Flame-CLM": "SouL Flame"}
+REPOS = {"forge": "FORGE", "cupellum": "Cupellum", "SouL-Flame-CLM": "SouL Flame", "pyrite": "pyrite"}
 MAX_ROWS = 6
 START, END = "<!-- HEPHAESTUS-LOG:START -->", "<!-- HEPHAESTUS-LOG:END -->"
 BOTS = ("[bot]", "dependabot", "github-actions")
