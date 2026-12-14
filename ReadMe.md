@@ -71,12 +71,12 @@ class Soufiane:
 
 | Date | Project | Change |
 |---|---|---|
+| 2026-12-13 | [Cupellum](https://github.com/githubsouf/cupellum) | [Add core benchmark: 888 cases from GSM8K, MMLU and seeded generators](https://github.com/githubsouf/cupellum/commit/c2502109e0a9b31a420fa261a12669076303d0ef) |
+| 2026-12-13 | [Cupellum](https://github.com/githubsouf/cupellum) | [Regression gate: enforce compatible runs, add statistics and repeats](https://github.com/githubsouf/cupellum/commit/4553453a4836eb3ca29510d32ddabbd3f687d068) |
 | 2026-12-13 | [FORGE](https://github.com/githubsouf/forge) | [FORGE v0.2: repair loop, AGENTS.md, sandboxed tests, verified lessons](https://github.com/githubsouf/forge/commit/7250b4b5997a72233c926f336c3b05dd6b1dce3b) |
 | 2026-12-13 | [Cupellum](https://github.com/githubsouf/cupellum) | [Tests: keep the local judge URL in one constant (line length)](https://github.com/githubsouf/cupellum/commit/21624359c4a3bf8c898dd226990cdb22aa249286) |
 | 2026-12-13 | [Cupellum](https://github.com/githubsouf/cupellum) | [Jev judge: run offline against a local llm2jev server](https://github.com/githubsouf/cupellum/commit/96cab4054cacd6c04c70a85f2245d095f92214ca) |
 | 2026-12-12 | [SouL Flame](https://github.com/githubsouf/SouL-Flame-CLM) | [README: link the sibling Hephaestus projects](https://github.com/githubsouf/SouL-Flame-CLM/commit/1dc9ea62fed0985a5af72ff2d1063f33169ccacc) |
-| 2026-12-12 | [FORGE](https://github.com/githubsouf/forge) | [README: link the sibling Hephaestus projects](https://github.com/githubsouf/forge/commit/988517089d18e0af55e2afac305d6ace74e49395) |
-| 2026-12-12 | [Cupellum](https://github.com/githubsouf/cupellum) | [README: link the sibling Hephaestus projects](https://github.com/githubsouf/cupellum/commit/453a86b50a9196426861868e33332d229a785fc5) |
 
 <p align="center"><sub>
   <a href="https://github.com/githubsouf/forge/releases/tag/v0.1.0">FORGE v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/cupellum/releases/tag/v0.1.0">Cupellum v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/forge/issues/1">FORGE patrol: 1 open finding across 3 repos</a><br/>
