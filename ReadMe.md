@@ -79,7 +79,7 @@ class Soufiane:
 | 2026-12-12 | [SouL Flame](https://github.com/githubsouf/SouL-Flame-CLM) | [README: link the sibling Hephaestus projects](https://github.com/githubsouf/SouL-Flame-CLM/commit/1dc9ea62fed0985a5af72ff2d1063f33169ccacc) |
 
 <p align="center"><sub>
-  <a href="https://github.com/githubsouf/forge/releases/tag/v0.1.0">FORGE v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/cupellum/releases/tag/v0.1.0">Cupellum v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/forge/issues/1">FORGE patrol: 1 open finding across 3 repos</a><br/>
+  <a href="https://github.com/githubsouf/forge/releases/tag/v0.1.0">FORGE v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/cupellum/releases/tag/v0.1.0">Cupellum v0.1.0</a> &nbsp;/&nbsp; <a href="https://github.com/githubsouf/forge/issues/1">FORGE patrol: 2 open findings across 3 repos</a><br/>
   refreshed every day by a GitHub Action in this repo
 </sub></p>
 
